@@ -1,0 +1,34 @@
+ErrorDocument 404 /404.html
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+RewriteRule ^about/?$ /about-us/ [L,R=301,NE]
+RewriteRule ^custom-orders/?$ /custom-resin-art/ [L,R=301,NE]
+RewriteRule ^tutorials/?$ /resin-art-tutorials/ [L,R=301,NE]
+RewriteRule ^achievements/?$ /about-us/#achievements [L,R=301,NE]
+RewriteRule ^shop/floral-resin-pendant/?$ /products/floral-resin-pendant/ [L,R=301,NE]
+RewriteRule ^shop/om-resin-pendant/?$ /products/om-resin-pendant/ [L,R=301,NE]
+RewriteRule ^shop/krishna-resin-bookmark/?$ /products/krishna-resin-bookmark/ [L,R=301,NE]
+RewriteRule ^shop/custom-resin-gift/?$ /products/custom-resin-gift/ [L,R=301,NE]
+RewriteRule ^shop/amber-swirl-earrings/?$ /products/amber-swirl-earrings/ [L,R=301,NE]
+RewriteRule ^shop/purple-wave-earrings/?$ /products/purple-wave-earrings/ [L,R=301,NE]
+RewriteRule ^shop/mosaic-moon-pendant/?$ /products/mosaic-moon-pendant/ [L,R=301,NE]
+RewriteRule ^shop/green-cluster-earrings/?$ /products/green-cluster-earrings/ [L,R=301,NE]
+RewriteRule ^shop/daisy-pendant/?$ /products/daisy-pendant/ [L,R=301,NE]
+RewriteRule ^shop/purple-cluster-earrings/?$ /products/purple-cluster-earrings/ [L,R=301,NE]
+RewriteRule ^shop/red-flower-earrings/?$ /products/red-flower-earrings/ [L,R=301,NE]
+RewriteRule ^shop/pink-resin-bangle/?$ /products/pink-resin-bangle/ [L,R=301,NE]
+RewriteRule ^shop/mosaic-square-pendant/?$ /products/mosaic-square-pendant/ [L,R=301,NE]
+RewriteRule ^shop/silver-leaf-earrings/?$ /products/silver-leaf-earrings/ [L,R=301,NE]
+RewriteRule ^shop/mosaic-letter-keychain/?$ /products/mosaic-letter-keychain/ [L,R=301,NE]
+RewriteRule ^shop/translucent-leaf-earrings/?$ /products/translucent-leaf-earrings/ [L,R=301,NE]
+RewriteRule ^shop/blue-purple-wave-earrings/?$ /products/blue-purple-wave-earrings/ [L,R=301,NE]
+RewriteRule ^shop/amethyst-drop-necklace/?$ /products/amethyst-drop-necklace/ [L,R=301,NE]
+RewriteRule ^shop/pressed-flower-hair-clips/?$ /products/pressed-flower-hair-clips/ [L,R=301,NE]
+RewriteRule ^shop/botanical-triangle-pendant/?$ /products/botanical-triangle-pendant/ [L,R=301,NE]
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/webp "access plus 1 year"
+ExpiresByType text/css "access plus 1 month"
+ExpiresByType application/javascript "access plus 1 month"
+</IfModule>

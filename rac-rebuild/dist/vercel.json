@@ -1,0 +1,137 @@
+{
+  "trailingSlash": true,
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/about",
+      "destination": "/about-us/",
+      "permanent": true
+    },
+    {
+      "source": "/custom-orders",
+      "destination": "/custom-resin-art/",
+      "permanent": true
+    },
+    {
+      "source": "/tutorials",
+      "destination": "/resin-art-tutorials/",
+      "permanent": true
+    },
+    {
+      "source": "/achievements",
+      "destination": "/about-us/#achievements",
+      "permanent": true
+    },
+    {
+      "source": "/shop/floral-resin-pendant",
+      "destination": "/products/floral-resin-pendant/",
+      "permanent": true
+    },
+    {
+      "source": "/shop/om-resin-pendant",
+      "destination": "/products/om-resin-pendant/",
+      "permanent": true
+    },
+    {
+      "source": "/shop/krishna-resin-bookmark",
+      "destination": "/products/krishna-resin-bookmark/",
+      "permanent": true
+    },
+    {
+      "source": "/shop/custom-resin-gift",
+      "destination": "/products/custom-resin-gift/",
+      "permanent": true
+    },
+    {
+      "source": "/shop/amber-swirl-earrings",
+      "destination": "/products/amber-swirl-earrings/",
+      "permanent": true
+    },
+    {
+      "source": "/shop/purple-wave-earrings",
+      "destination": "/products/purple-wave-earrings/",
+      "permanent": true
+    },
+    {
+      "source": "/shop/mosaic-moon-pendant",
+      "destination": "/products/mosaic-moon-pendant/",
+      "permanent": true
+    },
+    {
+      "source": "/shop/green-cluster-earrings",
+      "destination": "/products/green-cluster-earrings/",
+      "permanent": true
+    },
+    {
+      "source": "/shop/daisy-pendant",
+      "destination": "/products/daisy-pendant/",
+      "permanent": true
+    },
+    {
+      "source": "/shop/purple-cluster-earrings",
+      "destination": "/products/purple-cluster-earrings/",
+      "permanent": true
+    },
+    {
+      "source": "/shop/red-flower-earrings",
+      "destination": "/products/red-flower-earrings/",
+      "permanent": true
+    },
+    {
+      "source": "/shop/pink-resin-bangle",
+      "destination": "/products/pink-resin-bangle/",
+      "permanent": true
+    },
+    {
+      "source": "/shop/mosaic-square-pendant",
+      "destination": "/products/mosaic-square-pendant/",
+      "permanent": true
+    },
+    {
+      "source": "/shop/silver-leaf-earrings",
+      "destination": "/products/silver-leaf-earrings/",
+      "permanent": true
+    },
+    {
+      "source": "/shop/mosaic-letter-keychain",
+      "destination": "/products/mosaic-letter-keychain/",
+      "permanent": true
+    },
+    {
+      "source": "/shop/translucent-leaf-earrings",
+      "destination": "/products/translucent-leaf-earrings/",
+      "permanent": true
+    },
+    {
+      "source": "/shop/blue-purple-wave-earrings",
+      "destination": "/products/blue-purple-wave-earrings/",
+      "permanent": true
+    },
+    {
+      "source": "/shop/amethyst-drop-necklace",
+      "destination": "/products/amethyst-drop-necklace/",
+      "permanent": true
+    },
+    {
+      "source": "/shop/pressed-flower-hair-clips",
+      "destination": "/products/pressed-flower-hair-clips/",
+      "permanent": true
+    },
+    {
+      "source": "/shop/botanical-triangle-pendant",
+      "destination": "/products/botanical-triangle-pendant/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}

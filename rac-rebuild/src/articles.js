@@ -1,0 +1,138 @@
+// Blog articles. Each: slug, title, meta, date, links (collection slugs), lead (direct answer), sections [h2, html].
+// PENDING: have Sudhir review each article before switching the author from the brand to him.
+const A = [];
+const add = (slug, title, meta, links, lead, sections) => A.push({ slug, title, meta, links, lead, sections, date: "2026-12-20" });
+
+add("what-is-resin-art", "What Is Resin Art? A Complete Guide for Beginners",
+  "What resin art is, the materials it uses, how pieces are made and where it is used, explained simply for beginners in India.",
+  ["resin-jewellery", "resin-bookmarks"],
+  "Resin art is the craft of mixing a liquid resin with a hardener (or curing it with UV light), adding colour or objects such as dried flowers, and letting it set into a hard, glass-like solid. It is used to make jewellery, bookmarks, keychains, coasters, trays and wall art.",
+  [["What is resin, exactly?", "<p>Craft resin is a liquid polymer that turns solid through a chemical reaction. The two types most artists use are <strong>two-part epoxy resin</strong>, which cures when resin and hardener are mixed in a fixed ratio, and <strong>UV resin</strong>, a single liquid that hardens under an ultraviolet lamp.</p>"],
+   ["How is a resin piece made?", "<ol><li>Measure and mix resin and hardener exactly as the manufacturer specifies.</li><li>Add pigments, mica powders, glitter or inclusions.</li><li>Pour into a silicone mould or open bezel.</li><li>Pop surface bubbles and leave it to cure, undisturbed and dust-free.</li><li>Demould, sand edges and add a finishing coat or fittings.</li></ol>"],
+   ["What makes resin art unique?", "<p>Resin moves while it is liquid. Colours drift into each other and flowers settle at slightly different depths, so even pieces from the same mould turn out differently. That unpredictability is why handmade resin pieces are one of a kind.</p>"],
+   ["Where is resin art used?", "<p>Small pieces such as <a href=\"/collections/resin-earrings/\">earrings</a>, <a href=\"/collections/resin-pendants/\">pendants</a> and <a href=\"/collections/resin-bookmarks/\">bookmarks</a> are the most common, because they need little resin and cure quickly. Larger work includes trays, clocks, tabletops and preserved-flower frames.</p>"],
+   ["Is resin art safe to try at home?", "<p>Yes, with care. Wear nitrile gloves, work in a well-ventilated room, keep resin away from children and food areas, and wear a mask when sanding cured resin. Always follow the safety sheet that comes with your resin.</p>"]]);
+
+add("resin-art-ideas-for-beginners", "Beautiful Resin Art Ideas for Beginners",
+  "Easy resin art ideas for beginners: bookmarks, initial keychains, simple earrings and coasters, with tips on what to try first.",
+  ["personalised-gifts", "resin-bookmarks"],
+  "The best first resin projects are small, flat and forgiving: bookmarks, initial keychains, simple stud earrings and coasters. They use little resin, cure evenly and teach you mixing, pouring and demoulding without much waste.",
+  [["1. Initial keychains", "<p>Alphabet moulds are cheap and the result is an instant personalised gift. Sprinkle a few coloured chips into clear resin, as in our <a href=\"/products/mosaic-letter-keychain/\">Mosaic Letter Keychain</a>.</p>"],
+   ["2. Bookmarks", "<p>A long, flat mould is ideal for practising clarity. Add a printed picture, pressed leaves or glitter in the bottom third so the reading end stays clean.</p>"],
+   ["3. Simple studs", "<p>Small round or flower moulds help you learn colour placement. Try a two-tone fade, like our <a href=\"/products/red-flower-earrings/\">Red Flower Studs</a>.</p>"],
+   ["4. Coasters", "<p>Coasters show off cells and swirls. Use a deeper mould and pour in layers to avoid heat build-up.</p>"],
+   ["5. Pressed-flower pieces", "<p>Once you are comfortable, seal a fully dried flower in an open bezel. Dry flowers completely first; moisture causes browning.</p>"],
+   ["What to avoid as a beginner", "<p>Skip very deep pours and large tables until you understand cure times and heat. See our list of <a href=\"/blog/common-resin-art-mistakes/\">common beginner mistakes</a>.</p>"]]);
+
+add("what-is-epoxy-resin-art", "What Is Epoxy Resin Art?",
+  "Epoxy resin art explained: how two-part epoxy works, what it is used for, cure times and how it compares with UV resin.",
+  ["resin-jewellery"],
+  "Epoxy resin art is resin art made with two-part epoxy: a resin and a hardener mixed in a precise ratio, which react and cure into a hard, clear plastic over several hours to days. It is the most common resin for jewellery, coasters, trays and larger pours.",
+  [["How epoxy cures", "<p>When the two parts are mixed, a chemical reaction starts that gives off gentle heat. Most craft epoxies are touch-dry within a day and fully cured over several days, though every brand differs, so the label is your guide.</p>"],
+   ["Epoxy versus UV resin", "<table><thead><tr><th>Feature</th><th>Two-part epoxy</th><th>UV resin</th></tr></thead><tbody><tr><td>How it cures</td><td>Chemical reaction</td><td>UV lamp or sunlight</td></tr><tr><td>Cure time</td><td>Hours to days</td><td>Minutes, in thin layers</td></tr><tr><td>Best for</td><td>Moulds, larger pours</td><td>Small, thin pieces and touch-ups</td></tr><tr><td>Cost per piece</td><td>Lower for large work</td><td>Higher for large work</td></tr></tbody></table>"],
+   ["Why artists choose epoxy", "<p>Epoxy self-levels, stays clear when mixed well and gives working time to place flowers and colours carefully, which is why most pendants and earrings start as epoxy pours.</p>"]]);
+
+add("how-handmade-resin-jewellery-is-made", "How Handmade Resin Jewellery Is Created",
+  "Step by step: how a handmade resin pendant or pair of earrings is designed, poured, cured and finished at Resin Art Chamber.",
+  ["resin-jewellery", "resin-pendants"],
+  "Handmade resin jewellery is made in five stages: design, mixing, pouring, curing and finishing. Each stage is done by hand, and the whole process takes several days because the resin needs time to cure properly.",
+  [["1. Design", "<p>Every piece starts with an idea: a colour story, a flower, a shape. Inclusions such as flowers are dried completely beforehand.</p>"],
+   ["2. Mixing and colouring", "<p>Resin and hardener are measured exactly and stirred slowly to avoid bubbles. Pigment is added a little at a time to get transparent fades like our <a href=\"/products/purple-wave-earrings/\">Purple Wave Earrings</a>.</p>"],
+   ["3. Pouring", "<p>Resin goes into a silicone mould or an open bezel, often in layers so a flower can be positioned at the right depth.</p>"],
+   ["4. Curing", "<p>The piece rests undisturbed and covered from dust until fully hard.</p>"],
+   ["5. Finishing", "<p>Edges are sanded, a final glossy coat may be added, and hooks, chains or bails are attached.</p>"],
+   ["Why small variations happen", "<p>Because colours move and flowers vary, each handmade piece differs slightly from its photograph. That is a mark of handwork, not a defect.</p>"]]);
+
+add("personalised-resin-gift-ideas-india", "Best Personalised Resin Art Gift Ideas in India",
+  "Personalised resin gift ideas for birthdays, festivals and anniversaries in India: initial keychains, bookmarks, floral pendants and keepsakes.",
+  ["personalised-gifts", "spiritual-resin-art"],
+  "The best personalised resin gifts are small things people use every day, made meaningful with a detail chosen for them: an initial keychain, a name bookmark, a pendant with their favourite flower, or a devotional piece for festivals.",
+  [["For birthdays", "<p>An <a href=\"/products/mosaic-letter-keychain/\">initial keychain</a> or a pendant in their favourite colour. Both are affordable and genuinely useful.</p>"],
+   ["For readers and students", "<p>A <a href=\"/collections/resin-bookmarks/\">resin bookmark</a> with a name, quote or illustration lasts far longer than paper.</p>"],
+   ["For festivals", "<p>Om and Krishna pieces from our <a href=\"/collections/spiritual-resin-art/\">spiritual collection</a> are thoughtful gifts for family and elders.</p>"],
+   ["For anniversaries", "<p>A <a href=\"/custom-resin-art/\">custom keepsake</a> holding colours or a flower from a meaningful day.</p>"],
+   ["Ordering tip", "<p>Personalised pieces need curing time, so order well before the date and confirm the timeline with us when you enquire.</p>"]]);
+
+add("how-to-care-for-resin-jewellery", "How to Care for Resin Jewellery",
+  "Simple care rules that keep handmade resin jewellery clear, glossy and scratch-free for years.",
+  ["resin-jewellery", "resin-earrings"],
+  "To care for resin jewellery, keep it away from water, perfume, heat and long periods of direct sunlight, wipe it with a soft dry cloth, and store each piece separately in a pouch or box.",
+  [["Daily wear", "<ul><li>Put jewellery on <em>after</em> perfume, lotion and hairspray.</li><li>Take it off before bathing, swimming, cooking or exercise.</li><li>Avoid hand sanitiser on rings and bangles.</li></ul>"],
+   ["Cleaning", "<p>Wipe with a soft, dry microfibre cloth. If needed, use a barely damp cloth and dry immediately. Do not use alcohol, acetone or abrasive cleaners.</p>"],
+   ["Storage", "<p>Resin is softer than metal and stone, so store pieces apart to prevent scratches. A cool, dark drawer is ideal.</p>"],
+   ["Sunlight and heat", "<p>Ultraviolet light slowly yellows most resins, and high heat (like a car dashboard) can soften them. Short everyday exposure is fine; long storage in the sun is not.</p>"],
+   ["Metal parts", "<p>Hooks and chains are separate from the resin. Keep them dry to protect their finish.</p>"]]);
+
+add("how-long-does-resin-art-last", "How Long Does Resin Art Last?",
+  "How long handmade resin art lasts, what causes yellowing and wear, and how to make resin jewellery last for years.",
+  ["resin-jewellery"],
+  "Fully cured, well-made resin art can last for many years. Its lifespan depends mainly on three things: how well it was mixed and cured, how much UV light and heat it is exposed to, and how carefully it is handled and stored.",
+  [["What shortens its life", "<ul><li><strong>UV exposure:</strong> causes gradual yellowing, especially in clear pieces.</li><li><strong>Heat:</strong> can soften or warp resin.</li><li><strong>Chemicals:</strong> perfumes and solvents can dull the surface.</li><li><strong>Scratches:</strong> from storing pieces together.</li></ul>"],
+   ["Do preserved flowers fade?", "<p>Dried flowers sealed in resin are protected from air, but strong light can still fade natural colour over time. Keep floral pieces out of direct sun when not being worn.</p>"],
+   ["How to make it last", "<p>Follow our <a href=\"/blog/how-to-care-for-resin-jewellery/\">resin jewellery care guide</a>: store pieces apart, out of sunlight, and clean them with a dry cloth.</p>"]]);
+
+add("resin-art-vs-epoxy-art", "Resin Art vs Epoxy Art: What Is the Difference?",
+  "Resin art and epoxy art compared: why all epoxy art is resin art but not all resin art is epoxy, with a simple comparison table.",
+  ["resin-jewellery"],
+  "All epoxy art is resin art, but not all resin art is epoxy art. \"Resin art\" is the umbrella term for work made with any craft resin; \"epoxy art\" is resin art made specifically with two-part epoxy resin.",
+  [["Quick comparison", "<table><thead><tr><th></th><th>Resin art</th><th>Epoxy art</th></tr></thead><tbody><tr><td>Meaning</td><td>Any craft resin</td><td>Two-part epoxy only</td></tr><tr><td>Materials</td><td>Epoxy, UV resin, others</td><td>Epoxy resin + hardener</td></tr><tr><td>Typical use</td><td>Jewellery to furniture</td><td>Moulds, trays, river tables</td></tr></tbody></table>"],
+   ["Which term should you search for?", "<p>If you are shopping for finished pieces, both terms describe the same kind of product. If you are buying supplies, check the label, because epoxy and UV resin are used very differently. Learn more in <a href=\"/blog/what-is-epoxy-resin-art/\">What Is Epoxy Resin Art?</a></p>"]]);
+
+add("how-to-choose-handmade-resin-jewellery", "How to Choose Handmade Resin Jewellery",
+  "What to look for when buying handmade resin jewellery: clarity, finish, fittings, weight and the seller's transparency.",
+  ["resin-jewellery", "resin-earrings"],
+  "Good handmade resin jewellery is clear where it should be clear, smooth at the edges, light to wear, and sold by someone who shows real photographs and explains that each piece varies slightly.",
+  [["Check the finish", "<p>Edges should be smooth to the touch, without sharp burrs. A few tiny bubbles are normal in handwork; large cloudy patches or a sticky surface are not.</p>"],
+   ["Think about weight and shape", "<p>Resin is light, so long earrings such as our <a href=\"/products/purple-wave-earrings/\">wave drops</a> are comfortable. Studs suit daily wear; statement pieces suit occasions.</p>"],
+   ["Look at the fittings", "<p>Ask what the hooks and chains are made of if you have sensitive skin.</p>"],
+   ["Buy from transparent makers", "<p>Look for original photographs, clear policies and a maker you can contact. Our pieces are photographed by us and made in our own studio.</p>"]]);
+
+add("floral-resin-art-ideas", "Creative Floral Resin Art Ideas",
+  "Floral resin art ideas using pressed flowers, leaves and ferns: pendants, hair clips, bookmarks and keepsakes, with drying tips.",
+  ["floral-resin-jewellery"],
+  "Floral resin art seals dried flowers, petals or leaves in clear resin. The most rewarding ideas are pendants, hair clips, bookmarks and keepsakes made from flowers with personal meaning.",
+  [["Pendants with a single bloom", "<p>One flower filling a round bezel, like our <a href=\"/products/daisy-pendant/\">Preserved Daisy Pendant</a>, is simple and striking.</p>"],
+   ["Layered botanicals", "<p>Combine a flower with ferns over shimmer, as in the <a href=\"/products/botanical-triangle-pendant/\">Botanical Triangle Pendant</a>.</p>"],
+   ["Hair clips", "<p>Flat clips are a wonderful canvas for tiny pressed daisies and gold flakes. See our <a href=\"/products/pressed-flower-hair-clips/\">Pressed Flower Hair Clips</a>.</p>"],
+   ["Memory keepsakes", "<p>Flowers from a wedding, puja or special day can be dried and preserved. Ask about a <a href=\"/custom-resin-art/\">custom keepsake</a>.</p>"],
+   ["Drying flowers properly", "<p>Flowers must be completely dry, flat-pressed or dried in silica gel, before they meet resin. Any moisture causes browning.</p>"]]);
+
+add("common-resin-art-mistakes", "Common Resin Art Mistakes Beginners Should Avoid",
+  "The most common resin art mistakes: wrong ratios, fast stirring, cold rooms, damp flowers and demoulding too early, and how to avoid them.",
+  ["resin-jewellery"],
+  "Most beginner resin problems come from six mistakes: inaccurate mixing ratios, stirring too fast, working in a cold room, using damp inclusions, pouring too deep at once and demoulding before a full cure.",
+  [["The six mistakes", "<ol><li><strong>Guessing the ratio.</strong> Measure exactly; the wrong ratio leaves resin soft or sticky.</li><li><strong>Whipping in bubbles.</strong> Stir slowly and scrape the sides.</li><li><strong>Cold rooms.</strong> Resin thickens and cures poorly when cold.</li><li><strong>Damp flowers.</strong> Moisture turns petals brown.</li><li><strong>Pouring too deep.</strong> Deep pours can overheat; pour in layers.</li><li><strong>Demoulding early.</strong> Wait for a full cure to avoid dents and bends.</li></ol>"],
+   ["Safety is not optional", "<p>Gloves, ventilation and a mask for sanding should be part of every session.</p>"],
+   ["Learn by watching", "<p>Our <a href=\"/resin-art-tutorials/\">tutorials</a> and <a href=\"https://www.youtube.com/@ResinArtChamber\" rel=\"noopener\">YouTube channel</a> show techniques step by step.</p>"]]);
+
+add("guide-to-personalised-resin-gifts", "A Complete Guide to Personalised Resin Gifts",
+  "Everything you need to order a personalised resin gift: what can be personalised, what to share, timelines and care.",
+  ["personalised-gifts"],
+  "A personalised resin gift is a resin piece made around a detail you choose, such as an initial, name, colour, flower or symbol. To order one, decide on the type of piece, gather your details and a reference image, and allow time for the resin to cure.",
+  [["What can be personalised", "<ul><li>Initials and names</li><li>Colours and colour fades</li><li>Dried flowers from an occasion</li><li>Symbols and illustrations</li></ul>"],
+   ["What to share when you order", "<p>The type of piece, your idea in a few sentences, a reference photo and your date. Use our <a href=\"/custom-resin-art/\">custom order form</a>.</p>"],
+   ["How long it takes", "<p>Resin needs curing time and every design is different, so we confirm a timeline with you before you commit.</p>"]]);
+
+add("resin-earrings-vs-traditional-earrings", "Resin Earrings vs Traditional Earrings",
+  "Resin earrings compared with metal, glass and stone earrings on weight, colour, durability, care and price.",
+  ["resin-earrings"],
+  "Resin earrings are much lighter than metal, glass or stone earrings of the same size and can hold colours and inclusions those materials cannot. They are softer, so they need a little more care to avoid scratches and heat.",
+  [["Side-by-side", "<table><thead><tr><th></th><th>Resin</th><th>Metal / stone</th></tr></thead><tbody><tr><td>Weight</td><td>Very light</td><td>Heavier</td></tr><tr><td>Colour range</td><td>Unlimited, translucent</td><td>Limited by material</td></tr><tr><td>Inclusions</td><td>Flowers, glitter, art</td><td>Rare</td></tr><tr><td>Scratch resistance</td><td>Lower</td><td>Higher</td></tr><tr><td>Care</td><td>Avoid heat and chemicals</td><td>Varies</td></tr></tbody></table>"],
+   ["Who resin earrings suit", "<p>Anyone who loves bold, long or colourful earrings but finds heavy pieces uncomfortable. Browse our <a href=\"/collections/resin-earrings/\">resin earrings</a>.</p>"]]);
+
+add("how-to-choose-resin-bookmark", "How to Choose the Perfect Resin Bookmark",
+  "How to choose a resin bookmark: size, thickness, design, personalisation and care tips for readers.",
+  ["resin-bookmarks"],
+  "The perfect resin bookmark is thin enough not to strain a book's spine, long enough to stand out of the pages, smooth at the edges and carries a design that means something to the reader.",
+  [["Thickness and edges", "<p>Choose a slim bookmark with rounded, sanded edges so it will not mark pages.</p>"],
+   ["Design", "<p>Illustrations, like our <a href=\"/products/krishna-resin-bookmark/\">Krishna bookmark</a>, pressed flowers or a name all work well.</p>"],
+   ["Care", "<p>Keep it out of hot cars and direct sun, and wipe it clean with a dry cloth.</p>"]]);
+
+add("story-behind-handmade-resin-art", "The Story Behind Handmade Resin Art",
+  "How Resin Art Chamber began in 2022 with founder Sudhir Singh from a village in Ghazipur, and what handmade resin art means to us.",
+  ["resin-jewellery", "personalised-gifts"],
+  "Resin Art Chamber was started in 2022 by Sudhir Singh, who grew up in a small village in Ghazipur, Uttar Pradesh. It began with a belief that art can be worn, gifted and used every day, and grew into a handmade brand and a YouTube community of more than 100,000 subscribers.",
+  [["Why handmade matters", "<p>A machine-made piece is identical every time. A handmade resin piece carries the small decisions of the person who poured it: where a flower settles, how far a colour drifts.</p>"],
+   ["Read the full story", "<p>Meet <a href=\"/founder/\">Sudhir Singh</a> and learn more <a href=\"/about-us/\">about Resin Art Chamber</a>.</p>"]]);
+
+module.exports = A;
