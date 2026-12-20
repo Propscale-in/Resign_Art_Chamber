@@ -1,3 +1,65 @@
 import Image from "next/image";
-const gallery=[["/images/om-pendant.webp","Om resin pendant"],["/images/krishna-bookmark.webp","Krishna resin bookmark"],["/images/floral-pendant.webp","Floral resin pendant"],["/images/silver-award.webp","YouTube Silver Creator Award"],["/images/100k-celebration.webp","100K celebration"],["/images/100k-cake-celebration.webp","100K cake celebration"]];
-export default function Gallery(){return <div className="page-shell"><div className="page-intro"><span className="eyebrow">THE CREATIVE JOURNAL</span><h1>Our little <em>gallery.</em></h1><p>A collection of handmade pieces and special moments from Resin Art Chamber.</p></div><div className="gallery-grid">{gallery.map(([src,alt])=><div className="gallery-item" key={src}><Image src={src} alt={alt} fill sizes="(max-width:700px) 100vw, 33vw"/><span>{alt}</span></div>)}</div></div>}
+import type { Metadata } from "next";
+import Breadcrumbs, { breadcrumbListSchema } from "@/components/breadcrumbs";
+import JsonLd from "@/components/json-ld";
+import { IMG } from "@/data/site";
+import { pageMetadata } from "@/lib/page-metadata";
+
+const title = "Resin Art Gallery | Handmade Pieces by Resin Art Chamber";
+const description =
+  "Original photographs of handmade resin jewellery, accessories and milestones from Resin Art Chamber.";
+const crumbs = [
+  { name: "Home", href: "/" },
+  { name: "Gallery", href: "/gallery/" },
+];
+const galleryImages = Object.entries(IMG).filter(
+  ([stem]) => stem !== "resin-art-chamber-logo",
+);
+
+export function generateMetadata(): Metadata {
+  return pageMetadata({
+    title,
+    description,
+    path: "/gallery/",
+    image: "floral-teardrop-resin-pendant",
+  });
+}
+
+export default function GalleryPage() {
+  return (
+    <>
+      <Breadcrumbs items={crumbs} />
+      <section className="band top">
+        <div className="wrap">
+          <div className="sec-head">
+            <h1>Gallery</h1>
+            <p>
+              Handmade pieces and special moments from Resin Art Chamber, all
+              photographed by us.
+            </p>
+          </div>
+          <div className="masonry">
+            {galleryImages.map(([stem, [width, height, alt]]) => (
+              <figure key={stem}>
+                <Image
+                  src={`/assets/img/${stem}.webp`}
+                  width={width}
+                  height={height}
+                  alt={alt}
+                  sizes="(max-width:700px) 100vw, 25vw"
+                />
+                <figcaption>{alt}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+      </section>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@graph": [breadcrumbListSchema(crumbs)],
+        }}
+      />
+    </>
+  );
+}
