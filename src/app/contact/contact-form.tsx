@@ -1,0 +1,3 @@
+"use client";
+import { useState } from "react";
+export default function ContactForm(){const [sent,setSent]=useState(false);return <form className="contact-form" onSubmit={e=>{e.preventDefault();setSent(true)}}><label>Your name<input required placeholder="Full name"/></label><label>Email address<input type="email" required placeholder="you@example.com"/></label><label className="full-field">Message<textarea rows={5} required placeholder="How can we help?"/></label><button className="button button-dark">Send message</button>{sent&&<p className="form-note">Demo only: connect an email or form service before using this form for real messages.</p>}</form>}

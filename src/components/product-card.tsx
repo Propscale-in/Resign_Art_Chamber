@@ -1,0 +1,4 @@
+import Image from "next/image";
+import Link from "next/link";
+import type { Product } from "@/data/products";
+export default function ProductCard({product}:{product:Product}){return <article className="product-card"><Link href={`/shop/${product.slug}`} className="product-image"><Image src={product.image} alt={product.name} fill sizes="(max-width:700px) 50vw, 25vw"/></Link><div className="product-info"><span className="eyebrow">{product.category}</span><h3><Link href={`/shop/${product.slug}`}>{product.name}</Link></h3><div className="product-bottom"><strong>{product.price === undefined ? "Price on request" : `₹${product.price.toLocaleString("en-IN")}`}</strong><Link href={`/shop/${product.slug}`} className="text-link">View details ↗</Link></div></div></article>}

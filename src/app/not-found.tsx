@@ -1,0 +1,1 @@
+import Link from "next/link";export default function NotFound(){return <div className="empty-state page-shell"><span className="eyebrow">404 · PAGE NOT FOUND</span><h1>Looks like this page <em>melted away.</em></h1><Link className="button button-dark" href="/">Back to home</Link></div>}

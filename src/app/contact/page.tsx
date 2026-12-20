@@ -1,0 +1,4 @@
+import ContactForm from "./contact-form";
+import { site } from "@/data/site";
+import { Instagram, Youtube } from "lucide-react";
+export default function Contact(){return <div className="page-shell"><div className="page-intro"><span className="eyebrow">SAY HELLO</span><h1>We’d love to hear <em>from you.</em></h1><p>Questions about a product, a custom idea or learning resin art? Send us a note.</p></div><div className="contact-layout"><ContactForm/><aside className="contact-aside"><h2>Connect with us</h2><a href={site.instagram} target="_blank" rel="noreferrer"><Instagram/> Instagram ↗</a><a href={site.youtube} target="_blank" rel="noreferrer"><Youtube/> YouTube ↗</a><p className="muted">For custom orders, use the dedicated enquiry form.</p></aside></div></div>}

@@ -1,0 +1,2 @@
+import OrderForm from "./order-form";
+export default function CustomOrders(){return <div className="page-shell"><div className="page-intro"><span className="eyebrow">MADE JUST FOR YOU</span><h1>Dream it. We’ll <em>craft it.</em></h1><p>Share your idea for a personalised resin creation. We’ll review your request and discuss the details.</p></div><OrderForm/></div>}

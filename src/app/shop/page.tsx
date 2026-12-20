@@ -1,0 +1,3 @@
+import ProductCard from "@/components/product-card";
+import { products } from "@/data/products";
+export default function Shop(){return <div className="page-shell"><div className="page-intro"><span className="eyebrow">THE COLLECTION</span><h1>Find your <em>favourite.</em></h1><p>Thoughtful handmade resin creations for gifting, keeping and celebrating.</p></div><div className="product-grid">{products.map(p=><ProductCard key={p.slug} product={p}/>)}</div></div>}
