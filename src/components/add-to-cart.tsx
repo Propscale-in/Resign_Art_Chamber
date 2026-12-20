@@ -31,7 +31,6 @@ export default function AddToCart({
           },
           quantity,
         );
-        alert("Added to your demo cart.");
       }}
     >
       Add to cart

@@ -14,9 +14,9 @@ A responsive Next.js storefront and brand website starter for Resin Art Chamber.
 3. Keep the detected Next.js settings and deploy.
 
 ## Before accepting real orders
-- Replace sample prices and descriptions in `src/data/products.ts`.
+- Review product prices and descriptions in `src/data/products.ts`.
 - Add a real WhatsApp business number in `src/data/site.ts` (international format, digits only).
-- Connect contact/custom order forms to a trusted backend or form service. Current forms validate in the browser and show a demo confirmation only.
+- Connect contact and custom order forms to a trusted backend or form service.
 - Add actual YouTube video IDs in `src/data/site.ts`.
 
-The cart is a browser-local demo using localStorage. No payment processing or order database is connected.
+The cart is saved in browser localStorage and shared by the cart and checkout pages. Configure the UPI ID and order notification settings before accepting orders.

@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
+import { useCart } from "@/components/cart-provider";
 
 const shopLinks = [
   ["Resin Jewellery", "/collections/resin-jewellery/"],
@@ -51,6 +52,8 @@ export default function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const [searchOpen, setSearchOpen] = useState(false);
+  const { items } = useCart();
+  const cartCount = items.reduce((total, item) => total + item.qty, 0);
 
   return (
     <>
@@ -240,11 +243,19 @@ export default function SiteHeader() {
               </svg>
               <span className="count" hidden />
             </Link>
-            <Link className="tool" href="/cart/" aria-label="Shopping cart">
+            <Link
+              className="tool"
+              href="/cart/"
+              aria-label={`Shopping cart, ${cartCount} ${
+                cartCount === 1 ? "item" : "items"
+              }`}
+            >
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M6 7h12l1 13H5L6 7zm3 0a3 3 0 0 1 6 0" fill="none" stroke="currentColor" strokeWidth="1.8" />
               </svg>
-              <span className="count" hidden />
+              <span className="count" hidden={cartCount === 0}>
+                {cartCount}
+              </span>
             </Link>
             <Link className="tool hide-sm" href="/account/" aria-label="My account">
               <svg viewBox="0 0 24 24" aria-hidden="true">
