@@ -1,6 +1,6 @@
 /* Resin Art Chamber — site styles */
 :root{--bg:#FCFAF6;--bg2:#F1EBDF;--sage:#DCE3D6;--pri:#34493C;--pri-d:#263B32;--acc:#A47E4E;--acc-d:#7E5F37;--ink:#263B32;--mut:#62665B;--line:#E2DACB;--white:#fff;
---serif: var(--font-serif), Georgia, serif;--sans: var(--font-sans), system-ui, sans-serif;--r:6px;--wrap:1240px}
+--serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;--sans: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;--r:6px;--wrap:1240px}
 *,*::before,*::after{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:96px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.65 var(--sans);overflow-x:clip}
