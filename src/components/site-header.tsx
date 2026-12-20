@@ -61,7 +61,7 @@ export default function SiteHeader() {
           Creations <span aria-hidden="true">·</span> Custom Orders Available
         </p>
       </div>
-      <header className="site-head">
+      <header className={menuOpen ? "site-head menu-open" : "site-head"}>
         <div className="wrap head-row">
           <button
             className="menu-btn"
@@ -92,7 +92,26 @@ export default function SiteHeader() {
             id="nav"
             className={menuOpen ? "nav open" : "nav"}
             aria-label="Main"
+            onClick={(event) => {
+              const target = event.target;
+              if (target instanceof Element && target.closest("a")) {
+                setMenuOpen(false);
+              }
+            }}
           >
+            <div className="nav-mobile-head">
+              <span>Menu</span>
+              <button
+                className="nav-close"
+                type="button"
+                aria-label="Close menu"
+                onClick={() => setMenuOpen(false)}
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m6 6 12 12M18 6 6 18" />
+                </svg>
+              </button>
+            </div>
             <ul>
               <li>
                 <Link href="/" aria-current={isCurrent("/") ? "page" : undefined}>
@@ -196,6 +215,14 @@ export default function SiteHeader() {
               </li>
             </ul>
           </nav>
+          {menuOpen && (
+            <button
+              className="nav-backdrop"
+              type="button"
+              aria-label="Close menu"
+              onClick={() => setMenuOpen(false)}
+            />
+          )}
           <div className="tools">
             <button
               className="tool"
