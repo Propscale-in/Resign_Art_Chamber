@@ -1,20 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-
-function readWishlist(): string[] {
-  try {
-    const stored: unknown = JSON.parse(
-      localStorage.getItem("rac-wish") ?? "[]",
-    );
-    return Array.isArray(stored)
-      ? stored.filter((slug): slug is string => typeof slug === "string")
-      : [];
-  } catch (error) {
-    console.error("Failed to load the wishlist from local storage.", error);
-    return [];
-  }
-}
+import { readWishlist, writeWishlist } from "@/lib/wishlist";
 
 export default function WishlistButton({
   productSlug,
@@ -36,12 +23,7 @@ export default function WishlistButton({
     const next = current.includes(productSlug)
       ? current.filter((slug) => slug !== productSlug)
       : [...current, productSlug];
-    try {
-      localStorage.setItem("rac-wish", JSON.stringify(next));
-    } catch (error) {
-      console.error("Failed to save the wishlist to local storage.", error);
-    }
-    setSaved(next.includes(productSlug));
+    if (writeWishlist(next)) setSaved(next.includes(productSlug));
   }
 
   return (
